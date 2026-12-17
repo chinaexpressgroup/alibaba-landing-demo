@@ -1,0 +1,992 @@
+<!-- =========================================================================
+     لندینگ پیج «خرید از سایت علی‌بابا چین» - چاینا اکسپرس
+     الهام‌گرفته از معماری صفحه buy-from-china | پالت آبی آسمانی + نارنجی علی‌بابا | فونت IRANYekanWeb
+========================================================================== -->
+<div class="ce-al-editorial" dir="rtl" lang="fa">
+  <style>
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanweblight.ttf') format('truetype'); font-weight: 300; font-display: swap; }
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanwebregular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanwebmedium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanwebbold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanwebextrabold.ttf') format('truetype'); font-weight: 800; font-display: swap; }
+    @font-face { font-family: 'IRANYekanWeb'; src: url('/wp-content/uploads/fonts/iranyekanwebblack.ttf') format('truetype'); font-weight: 900; font-display: swap; }
+
+    .ce-al-editorial {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #eef4fa;
+      --ink: #0b2239;
+      --ink-soft: #435b73;
+      --ink-muted: #6c8299;
+      --sky: #0284c7;
+      --sky-light: #0ea5e9;
+      --sky-soft: rgba(2, 132, 199, 0.08);
+      --sky-border: rgba(2, 132, 199, 0.22);
+      --ali: #f97316;
+      --ali-soft: rgba(249, 115, 22, 0.1);
+      --border: #dfe7f0;
+      --border-strong: #c8d6e5;
+      --shadow-sm: 0 12px 30px -18px rgba(11, 34, 57, 0.14);
+      --shadow-md: 0 24px 56px -28px rgba(11, 34, 57, 0.18);
+
+      font-family: 'IRANYekanWeb', 'IRANYekan', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+      overflow-x: clip;
+      box-sizing: border-box;
+    }
+
+    .ce-al-editorial *, .ce-al-editorial *::before, .ce-al-editorial *::after {
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+
+    .ce-wrap { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+    .ce-sec { padding: clamp(44px, 6vw, 84px) 0; }
+    .ce-sec-alt { background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    /* تیترها و تگ‌ها دقیقاً با ریتم صفحه خرید از چین */
+    .ce-head { max-width: 780px; margin-bottom: clamp(24px, 3.5vw, 40px); }
+    .ce-head.is-center { margin-inline: auto; text-align: center; }
+
+    .ce-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--sky-soft);
+      border: 1px solid var(--sky-border);
+      color: var(--sky);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .ce-eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sky-light);
+      flex-shrink: 0;
+    }
+
+    .ce-h2 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 3vw, 36px);
+      font-weight: 900;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .ce-h2 span { color: var(--sky); }
+    .ce-sub { margin: 0; font-size: 15.2px; color: var(--ink-soft); line-height: 1.95; }
+
+    /* دکمه‌های کپسولی مدرن (الهام از دکمه مشکی-ذغالی و سفید صفحه خرید از چین) */
+    .ce-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .ce-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 25px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none !important;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .ce-btn-dark {
+      background: var(--ink);
+      color: #ffffff !important;
+      box-shadow: 0 12px 26px -12px rgba(11, 34, 57, 0.55);
+    }
+    .ce-btn-dark:hover { background: #143658; transform: translateY(-2px); }
+
+    .ce-btn-sky {
+      background: linear-gradient(135deg, var(--sky), var(--sky-light));
+      color: #ffffff !important;
+      box-shadow: 0 12px 26px -10px rgba(2, 132, 199, 0.55);
+    }
+    .ce-btn-sky:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+    .ce-btn-light {
+      background: #ffffff;
+      color: var(--ink) !important;
+      border-color: var(--border-strong);
+    }
+    .ce-btn-light:hover { border-color: var(--sky); color: var(--sky) !important; transform: translateY(-2px); }
+
+    .ce-btn-wa {
+      background: linear-gradient(135deg, #10b981, #0ea5e9);
+      color: #ffffff !important;
+      box-shadow: 0 12px 26px -10px rgba(16, 185, 129, 0.45);
+    }
+    .ce-btn-wa:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+    /* کارت‌های استاندارد سفید و شیشه‌ای روشن */
+    .ce-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    a.ce-card-link {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none !important;
+      color: inherit !important;
+    }
+    a.ce-card-link:hover {
+      transform: translateY(-4px);
+      border-color: var(--sky-light);
+      box-shadow: var(--shadow-md);
+    }
+    .ce-more {
+      margin-top: auto;
+      padding-top: 14px;
+      font-size: 13.2px;
+      font-weight: 800;
+      color: var(--sky);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s ease;
+    }
+    a.ce-card-link:hover .ce-more { gap: 10px; }
+
+    /* ================= ۱. HERO SECTION (الهام مستقیم از buy-from-china) ================= */
+    .ce-hero { padding: clamp(36px, 5vw, 72px) 0 clamp(32px, 4.5vw, 56px); }
+    .ce-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      gap: clamp(28px, 4.5vw, 56px);
+      align-items: center;
+    }
+    .ce-h1 {
+      margin: 0 0 18px;
+      font-size: clamp(32px, 4.1vw, 50px);
+      font-weight: 900;
+      line-height: 1.26;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .ce-h1-accent { display: block; color: var(--sky); margin-top: 4px; }
+    .ce-lead { margin: 0 0 24px; font-size: clamp(14.8px, 1.15vw, 16.2px); color: var(--ink-soft); line-height: 1.95; max-width: 570px; }
+
+    .ce-pills { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 28px; }
+    .ce-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink) !important;
+      text-decoration: none !important;
+    }
+    .ce-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--sky-light); }
+    .ce-pill:hover { border-color: var(--sky-light); }
+
+    /* قاب استودیویی عکس سه‌بعدی Hero (دقیقاً مشابه صفحه خرید از چین) */
+    .ce-hero-media {
+      position: relative;
+      border-radius: 28px;
+      background: linear-gradient(180deg, #eef3f8 0%, #f8fafd 60%, #e7eef6 100%);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+    .ce-hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+    .ce-media-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
+      box-shadow: 0 8px 20px -10px rgba(11, 34, 57, 0.22);
+    }
+    .ce-ali-dot {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--ali);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    /* ================= ۲. نوار اعتماد (شانگهای و تهران) + ۳ کارت نیاز ================= */
+    .ce-trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .ce-stat-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ce-stat-box strong { display: block; font-size: 20px; font-weight: 900; color: var(--sky); line-height: 1.25; }
+    .ce-stat-box span { display: block; font-size: 13px; font-weight: 700; color: var(--ink); }
+    .ce-stat-box small { display: block; font-size: 12px; color: var(--ink-muted); }
+
+    .ce-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .ce-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .ce-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+    .ce-card h3 { margin: 0 0 8px; font-size: 16.5px; font-weight: 800; color: var(--ink); }
+    .ce-card p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.85; }
+
+    /* ================= ۳. مسیر ۴ مرحله‌ای اسکرولی با ۴ تصویر سه‌بعدی اختصاصی ================= */
+    .ce-deck { position: relative; height: calc(4 * 72vh); z-index: 3; }
+    .ce-deck-sticky {
+      position: sticky;
+      top: 0;
+      height: 100dvh;
+      min-height: 580px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 16px 0;
+    }
+    .ce-deck-box {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: clamp(18px, 2.6vw, 30px);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .ce-deck-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .ce-deck-ctrl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .ce-step-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .ce-step-btn.is-active { background: var(--sky); color: #ffffff; border-color: var(--sky); }
+    .ce-arrow-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+    .ce-arrow-btn:hover { background: var(--ink); color: #ffffff; border-color: var(--ink); }
+    .ce-counter { font-size: 13px; font-weight: 900; color: var(--sky); background: var(--sky-soft); padding: 5px 12px; border-radius: 999px; }
+
+    .ce-bar-rail { width: 100%; height: 5px; border-radius: 999px; background: var(--surface-soft); overflow: hidden; }
+    .ce-bar-fill { height: 100%; width: 25%; border-radius: 999px; background: linear-gradient(90deg, var(--sky), var(--sky-light), var(--ali)); transition: width 0.22s ease; }
+
+    .ce-stage-grid { display: grid; position: relative; overflow: hidden; border-radius: 20px; }
+    .ce-slide {
+      grid-area: 1 / 1;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateX(-30px);
+      transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.35s ease;
+    }
+    .ce-slide.is-prev { transform: translateX(30px); }
+    .ce-slide.is-active { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(0); z-index: 2; }
+
+    .ce-slide-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(18px, 3.2vw, 36px);
+      align-items: center;
+      padding: clamp(16px, 2.5vw, 26px);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+    }
+    .ce-slide-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--sky-border);
+      color: var(--sky);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .ce-slide-inner h3 { margin: 0 0 10px; font-size: clamp(19px, 2.2vw, 26px); font-weight: 900; color: var(--ink); line-height: 1.35; }
+    .ce-slide-inner p { margin: 0 0 14px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.85; }
+    .ce-slide-img {
+      border-radius: 18px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+    .ce-slide-img img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+
+    /* ================= ۴. شفافیت تعرفه‌ها و باکس‌های داده‌محور ================= */
+    .ce-formula {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+    .ce-formula em { font-style: normal; color: var(--sky); }
+
+    .ce-price-val { font-size: 25px; font-weight: 900; color: var(--sky); margin: 6px 0 14px; }
+    .ce-price-val small { font-size: 13px; font-weight: 500; color: var(--ink-muted); }
+
+    .ce-list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 9px; }
+    .ce-list li { position: relative; padding-right: 22px; font-size: 14px; color: var(--ink-soft); }
+    .ce-list li::before { content: "✓"; position: absolute; right: 0; top: 0; color: var(--sky); font-weight: 900; }
+
+    .ce-data-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+    .ce-data-pill {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      text-align: center;
+    }
+    .ce-data-pill strong { display: block; font-size: 24px; font-weight: 900; color: var(--sky); line-height: 1.2; }
+    .ce-data-pill span { display: block; font-size: 12.8px; font-weight: 700; color: var(--ink-soft); margin-top: 4px; }
+
+    .ce-badge-chip {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .ce-badge-ver { background: #e0f2fe; color: #0369a1; }
+    .ce-badge-trd { background: #ffedd5; color: #c2410c; }
+    .ce-badge-gld { background: #fef9c3; color: #854d0e; }
+
+    /* ================= ۵. فرم استعلام واتساپ + FAQ + CTA ================= */
+    .ce-wa-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: clamp(24px, 4vw, 44px);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: start;
+    }
+    .ce-form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .ce-f { display: flex; flex-direction: column; gap: 5px; }
+    .ce-f.is-full { grid-column: 1 / -1; }
+    .ce-f label { font-size: 13px; font-weight: 800; color: var(--ink); }
+    .ce-inp, .ce-sel, .ce-txt {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 14px;
+      outline: none;
+    }
+    .ce-inp:focus, .ce-sel:focus, .ce-txt:focus { border-color: var(--sky); background: #ffffff; box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.14); }
+    .ce-chks { display: flex; flex-wrap: wrap; gap: 8px; border: 0; padding: 0; margin: 0; }
+    .ce-chk { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .ce-status { display: none; margin-top: 10px; padding: 10px 14px; border-radius: 12px; background: var(--sky-soft); border: 1px solid var(--sky-border); color: var(--ink); font-size: 13.5px; font-weight: 700; }
+    .ce-status.is-show { display: block; }
+
+    .ce-faq-list { display: grid; gap: 11px; max-width: 900px; margin: 0 auto; }
+    .ce-faq { background: #ffffff; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
+    .ce-faq summary { list-style: none; padding: 18px 22px; font-size: 15px; font-weight: 800; color: var(--ink); cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .ce-faq summary::-webkit-details-marker { display: none; }
+    .ce-faq-plus { width: 28px; height: 28px; border-radius: 50%; background: var(--sky-soft); color: var(--sky); display: inline-flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0; transition: transform 0.2s ease, background 0.2s ease; }
+    .ce-faq[open] .ce-faq-plus { transform: rotate(45deg); background: var(--sky); color: #ffffff; }
+    .ce-faq-body { padding: 14px 22px 18px; font-size: 14.2px; color: var(--ink-soft); line-height: 1.9; border-top: 1px solid var(--border); }
+    .ce-inline { color: var(--sky) !important; font-weight: 800; text-decoration: underline !important; text-underline-offset: 4px; }
+
+    .ce-final {
+      background: linear-gradient(135deg, var(--ink) 0%, #103b66 60%, var(--sky) 100%);
+      color: #ffffff;
+      border-radius: 28px;
+      padding: clamp(28px, 4.2vw, 48px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .ce-final h2 { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 900; color: #ffffff; }
+    .ce-final p { margin: 0; font-size: 14.8px; color: #dbeafe; max-width: 600px; }
+
+    @media (max-width: 960px) {
+      .ce-hero-grid, .ce-trust-strip, .ce-grid-3, .ce-grid-2, .ce-grid-4, .ce-data-grid, .ce-wa-card, .ce-slide-inner { grid-template-columns: 1fr; }
+      .ce-deck { height: calc(4 * 66vh); }
+      .ce-deck-sticky { min-height: 540px; }
+      .ce-slide-img img { max-height: 220px; object-fit: contain; background: #f8fafd; }
+    }
+    @media (max-width: 600px) {
+      .ce-form-grid { grid-template-columns: 1fr; }
+      .ce-actions { flex-direction: column; align-items: stretch; }
+    }
+  </style>
+
+  <!-- =========================== ۱. HERO SECTION =========================== -->
+  <header class="ce-hero">
+    <div class="ce-wrap">
+      <div class="ce-hero-grid">
+        <div>
+          <div class="ce-eyebrow">
+            <span class="ce-eyebrow-dot" aria-hidden="true"></span>
+            چاینا اکسپرس · شانگهای و تهران
+          </div>
+          <h1 class="ce-h1">
+            خرید از علی‌بابا چین
+            <span class="ce-h1-accent">مستقیم و بدون واسطه</span>
+          </h1>
+          <p class="ce-lead">
+            برای خرید نمونه (Sample)، سفارش خرد یا تأمین عمده از <strong>Alibaba.com</strong>، تیم چاینا اکسپرس در شانگهای اعتبار فروشنده را بررسی می‌کند و مذاکره، خرید، حواله یوان و کنترل کیفیت کالا را پیش می‌برد. تیم تهران هم هماهنگی حمل و پیگیری سفارش تا تحویل در ایران را بر عهده دارد. برای استعلام اولیه، لینک محصول یا عکس آن را همراه با تعداد تقریبی بفرستید.
+          </p>
+          <div class="ce-pills">
+            <a href="#ce-pricing" class="ce-pill">از نمونه تا سفارش عمده</a>
+            <a href="#ce-journey" class="ce-pill">اعتبارسنجی پیش از واریز</a>
+            <a href="https://chinaexpressgroup.com/advice-on-remittances/" class="ce-pill">هزینهٔ روشن و تحویل در ایران</a>
+          </div>
+          <div class="ce-actions">
+            <a href="#ce-whatsapp-inquiry" class="ce-btn ce-btn-dark">ثبت درخواست استعلام ←</a>
+            <a href="#ce-journey" class="ce-btn ce-btn-light">آشنایی با خدمات ↓</a>
+          </div>
+        </div>
+
+        <!-- تصویر سه‌بعدی اختصاصی ۱ (Hero) -->
+        <div class="ce-hero-media">
+          <div class="ce-media-badge">
+            <span class="ce-ali-dot">Alibaba.com</span>
+            <span>تأمین، بازرسی و حمل تا ایران</span>
+          </div>
+          <img src="/wp-content/uploads/alibaba-hero.jpg" alt="خرید مستقیم و حمل کالا از سایت علی‌بابا چین به ایران با چاینا اکسپرس" loading="eager">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== ۲. نوار اعتماد + ۳ کارت شروع سریع ===================== -->
+    <section class="ce-sec ce-sec-alt">
+      <div class="ce-wrap">
+        <div class="ce-head">
+          <div class="ce-eyebrow"><span class="ce-eyebrow-dot"></span>یک تیم در شانگهای و تهران</div>
+          <h2 class="ce-h2">یک مسیر روشن برای <span>خرید امن از علی‌بابا</span></h2>
+          <p class="ce-sub">بخش زیادی از فروشندگان علی‌بابا شرکت بازرگانی‌اند و ۱۰ تا ۳۰٪ بالاتر از کارخانه قیمت می‌دهند. حضور فیزیکی ما در شانگهای کمک می‌کند مستقیم از تولیدکننده واقعی بخرید.</p>
+        </div>
+
+        <div class="ce-trust-strip">
+          <div class="ce-stat-box">
+            <div><strong>+۱۲ سال</strong><span>سابقه اجرایی مدیران</span><small>بازرگانی تخصصی ایران و چین</small></div>
+          </div>
+          <div class="ce-stat-box">
+            <div><strong>دفتر شانگهای</strong><span>مذاکره و بازرسی حضوری</span><small>بررسی بار قبل از خروج از چین</small></div>
+          </div>
+          <div class="ce-stat-box">
+            <div><strong>تطبیق با ۱۶۸۸</strong><span>کشف کف قیمت کارخانه</span><small>حذف واسطه‌های گران‌فروش</small></div>
+          </div>
+        </div>
+
+        <div class="ce-grid-3">
+          <a href="#ce-whatsapp-inquiry" class="ce-card ce-card-link">
+            <h3>خرید با لینک آماده علی‌بابا</h3>
+            <p>محصول را در Alibaba پیدا کرده‌اید؟ لینک را بفرستید تا اعتبار فروشنده، قیمت نهایی و هزینه حمل هوایی یا دریایی را شفاف اعلام کنیم.</p>
+            <span class="ce-more">ارسال لینک در واتساپ ←</span>
+          </a>
+          <a href="https://chinaexpressgroup.com/sourcing/" class="ce-card ce-card-link">
+            <h3>سورسینگ و مقایسه با ۱۶۸۸</h3>
+            <p>هنوز فروشنده مطمئنی ندارید؟ تیم شانگهای ۳ گزینه معتبر (ترجیحاً کارخانه واقعی) را مقایسه و در گزارش PDF ارائه می‌دهد.</p>
+            <span class="ce-more">خدمات سورسینگ کالا ←</span>
+          </a>
+          <a href="https://chinaexpressgroup.com/inspection/" class="ce-card ce-card-link">
+            <h3>بازرسی بار و حواله یوان</h3>
+            <p>بدون نیاز به کارت ارزی، پرداخت یوانی انجام می‌شود و پیش از ارسال به ایران، گزارش تصویری از سلامت بار دریافت می‌کنید.</p>
+            <span class="ce-more">۵ مرحله کنترل کیفیت ←</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۳. مسیر ۴ مرحله‌ای اسکرولی با ۴ تصویر سه‌بعدی اختصاصی ===================== -->
+    <section class="ce-deck" id="ce-journey" data-scroll-deck aria-label="مسیر ۴ مرحله‌ای خرید از علی‌بابا">
+      <div class="ce-deck-sticky">
+        <div class="ce-wrap">
+          <div class="ce-deck-box">
+            <div class="ce-deck-top">
+              <div>
+                <div class="ce-eyebrow" style="margin-bottom:6px;"><span class="ce-eyebrow-dot"></span>مسیر خرید از علی‌بابا · اسکرول کنید یا کلیک بزنید</div>
+                <h2 class="ce-h2" style="margin-bottom:0;">از یک لینک ساده تا <span>تحویل در ایران</span></h2>
+              </div>
+              <div class="ce-deck-ctrl">
+                <button type="button" class="ce-arrow-btn" data-deck-prev aria-label="مرحله قبلی">→</button>
+                <button type="button" class="ce-step-btn is-active" data-go="0">۰۱</button>
+                <button type="button" class="ce-step-btn" data-go="1">۰۲</button>
+                <button type="button" class="ce-step-btn" data-go="2">۰۳</button>
+                <button type="button" class="ce-step-btn" data-go="3">۰۴</button>
+                <button type="button" class="ce-arrow-btn" data-deck-next aria-label="مرحله بعدی">←</button>
+                <span class="ce-counter" data-deck-counter>۰۱ / ۰۴</span>
+              </div>
+            </div>
+
+            <div class="ce-bar-rail"><div class="ce-bar-fill" data-deck-progress></div></div>
+
+            <div class="ce-stage-grid">
+              <!-- مرحله ۰۱ + تصویر سه‌بعدی ۲ -->
+              <article class="ce-slide is-active">
+                <div class="ce-slide-inner">
+                  <div>
+                    <span class="ce-slide-tag">مرحله ۰۱ از ۰۴ · شروع سریع</span>
+                    <h3>با یک لینک علی‌بابا یا عکس محصول شروع کنید</h3>
+                    <p>نیازی به ساخت اکانت علی‌بابا یا نگرانی از مسدود شدن IP ایران نیست. لینک صفحه محصول، عکس یا مشخصات فنی کالا و تعداد تقریبی را بفرستید تا بررسی اولیه آغاز شود.</p>
+                    <ul class="ce-list">
+                      <li>پشتیبانی از خرید نمونه (Sample)، خرده‌بار و سفارش عمده</li>
+                      <li>امکان شروع حتی بدون داشتن فروشنده مشخص</li>
+                    </ul>
+                    <a href="#ce-whatsapp-inquiry" class="ce-btn ce-btn-dark" style="padding:10px 20px; font-size:13.5px;">ارسال لینک محصول ←</a>
+                  </div>
+                  <div class="ce-slide-img">
+                    <img src="/wp-content/uploads/alibaba-step-1.jpg" alt="ارسال لینک یا عکس محصول علی‌بابا برای استعلام" loading="lazy">
+                  </div>
+                </div>
+              </article>
+
+              <!-- مرحله ۰۲ + تصویر سه‌بعدی ۳ -->
+              <article class="ce-slide">
+                <div class="ce-slide-inner">
+                  <div>
+                    <span class="ce-slide-tag">مرحله ۰۲ از ۰۴ · دفتر شانگهای</span>
+                    <h3>فروشنده را بشناسید؛ بعد تصمیم بگیرید</h3>
+                    <p>تیم مستقر ما در شانگهای سوابق ثبتی و حقوقی فروشنده علی‌بابا را استعلام می‌کند، کارخانه بودن یا واسطه بودن آن را مشخص می‌کند و به زبان چینی برای کف قیمت و کاهش MOQ مذاکره می‌نماید.</p>
+                    <ul class="ce-list">
+                      <li>استعلام ثبتی، سرمایه قانونی و تطابق حساب بانکی شرکتی</li>
+                      <li>مقایسه قیمت فروشنده علی‌بابا با کارخانه مرجع در ۱۶۸۸</li>
+                    </ul>
+                    <a href="https://chinaexpressgroup.com/sourcing/" class="ce-btn ce-btn-dark" style="padding:10px 20px; font-size:13.5px;">جزئیات سورسینگ و اعتبارسنجی ←</a>
+                  </div>
+                  <div class="ce-slide-img">
+                    <img src="/wp-content/uploads/alibaba-step-2.jpg" alt="اعتبارسنجی کارخانه و منبع‌یابی در چین" loading="lazy">
+                  </div>
+                </div>
+              </article>
+
+              <!-- مرحله ۰۳ + تصویر سه‌بعدی ۴ -->
+              <article class="ce-slide">
+                <div class="ce-slide-inner">
+                  <div>
+                    <span class="ce-slide-tag">مرحله ۰۳ از ۰۴ · پرداخت و کنترل کیفیت</span>
+                    <h3>حواله یوان امن و فرصت بررسی قبل از ارسال</h3>
+                    <p>بدون نیاز به ویزاکارت یا پی‌پال، تسویه با فروشنده از طریق حواله یوان تمیز انجام می‌شود. کالا پس از تحویل در انبار چین بررسی و گزارش تصویری برای تأیید نهایی شما ارسال می‌گردد.</p>
+                    <ul class="ce-list">
+                      <li>گزارش عکس و ویدیو در انبار چین برای بار خرد و نمونه</li>
+                      <li>امکان اعزام بازرس فنی به کارخانه برای سفارش‌های عمده</li>
+                    </ul>
+                    <a href="https://chinaexpressgroup.com/inspection/" class="ce-btn ce-btn-dark" style="padding:10px 20px; font-size:13.5px;">۵ مرحله کنترل کیفیت در چین ←</a>
+                  </div>
+                  <div class="ce-slide-img">
+                    <img src="/wp-content/uploads/alibaba-step-3.jpg" alt="حواله یوان و بازرسی کیفیت کالا در انبار چین" loading="lazy">
+                  </div>
+                </div>
+              </article>
+
+              <!-- مرحله ۰۴ + تصویر سه‌بعدی ۵ -->
+              <article class="ce-slide">
+                <div class="ce-slide-inner">
+                  <div>
+                    <span class="ce-slide-tag">مرحله ۰۴ از ۰۴ · حمل و تحویل ایران</span>
+                    <h3>مسیر حمل متناسب با کالا؛ تحویل مطمئن در ایران</h3>
+                    <p>بسته به وزن، حجم و زمان موردنیازتان، به‌صرفه‌ترین مسیر (حمل هوایی اکسپرس برای نمونه و خرده‌بار یا حمل دریایی LCL/FCL برای بار تجاری) انتخاب و تمام هزینه‌ها پیش از حرکت شفاف اعلام می‌شود.</p>
+                    <ul class="ce-list">
+                      <li>حمل هوایی سریع و دریایی منظم از کلیه بنادر چین</li>
+                      <li>پشتیبانی دفتر تهران در ثبت سفارش و امور گمرکی تا تحویل</li>
+                    </ul>
+                    <a href="https://chinaexpressgroup.com/transportation/" class="ce-btn ce-btn-dark" style="padding:10px 20px; font-size:13.5px;">خدمات حمل از چین به ایران ←</a>
+                  </div>
+                  <div class="ce-slide-img">
+                    <img src="/wp-content/uploads/alibaba-step-4.jpg" alt="حمل دریایی و هوایی کالا از چین به ایران" loading="lazy">
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۴. شفافیت هزینه‌ها و تعرفه‌ها (دقیقاً مشابه خرید از چین) ===================== -->
+    <section class="ce-sec ce-sec-alt" id="ce-pricing">
+      <div class="ce-wrap">
+        <div class="ce-head">
+          <div class="ce-eyebrow"><span class="ce-eyebrow-dot"></span>شفافیت هزینه‌ها</div>
+          <h2 class="ce-h2">پیش از خرید از علی‌بابا، <span>بدانید بابت چه چیزی پرداخت می‌کنید</span></h2>
+          <p class="ce-sub">پیداکردن فروشنده، خرید و بررسی کالا و حمل، هرکدام خدمت مستقل‌اند و فقط خدمات موردنیاز سفارش شما انتخاب می‌شوند.</p>
+        </div>
+
+        <div class="ce-formula">فرمول شفاف سفارش: <em>قیمت خود کالا</em> + <em>تعرفه خدمات انتخابی</em> + <em>هزینه حمل تا ایران</em></div>
+
+        <div class="ce-grid-2">
+          <article class="ce-card" style="display:flex; flex-direction:column;">
+            <span class="ce-badge-chip ce-badge-ver" style="align-self:flex-start;">شناخت اولیه بازار علی‌بابا و چین</span>
+            <h3 style="font-size:20px; font-weight:900;">سورسینگ مقدماتی</h3>
+            <div class="ce-price-val">۲۰۰ تا ۴۰۰ یوان <small>/ هزینه منبع‌یابی</small></div>
+            <ul class="ce-list">
+              <li>شناسایی و مقایسه فروشندگان مرتبط در علی‌بابا و بازار چین</li>
+              <li>استعلام قیمت واقعی، حداقل سفارش (MOQ) و زمان تولید اعلامی</li>
+              <li>معرفی ۳ گزینه مناسب‌تر در گزارش مقایسه‌ای PDF و پاورپوینت</li>
+            </ul>
+            <a href="#ce-whatsapp-inquiry" class="ce-btn ce-btn-light" style="margin-top:auto;">درخواست سورسینگ مقدماتی ←</a>
+          </article>
+
+          <article class="ce-card" style="display:flex; flex-direction:column; border-color:var(--sky-light); background:linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);">
+            <span class="ce-badge-chip" style="align-self:flex-start; background:var(--sky); color:#fff;">بررسی عمیق حقوقی و فنی</span>
+            <h3 style="font-size:20px; font-weight:900;">سورسینگ پیشرفته</h3>
+            <div class="ce-price-val">۴۰۰ تا ۶۰۰ یوان <small>/ هزینه منبع‌یابی و اعتبارسنجی</small></div>
+            <ul class="ce-list">
+              <li>تمام خدمات سورسینگ مقدماتی + استعلام ثبتی و تشخیص کارخانه از واسطه</li>
+              <li>بررسی ظرفیت تأمین، مدارک محصول و مذاکره کف قیمت به زبان چینی</li>
+              <li>تحلیل نقاط قوت و ضعف گزینه‌ها (پرداخت ۵۰٪ ابتدا و ۵۰٪ هنگام گزارش)</li>
+            </ul>
+            <a href="#ce-whatsapp-inquiry" class="ce-btn ce-btn-sky" style="margin-top:auto;">درخواست سورسینگ پیشرفته ←</a>
+          </article>
+        </div>
+
+        <div class="ce-card" style="margin-top:18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; background:var(--bg);">
+          <span style="font-size:14.2px; font-weight:700;"><strong>کسر هزینه سورسینگ:</strong> اگر خرید، حواله یوان و حمل را به ما بسپارید و وزن سفارش حداقل ۵ کیلو یا ارزش کالا بالای ۷۰۰۰ یوان باشد، هزینه سورسینگ در مرحله حواله کسر می‌شود.</span>
+          <a href="https://chinaexpressgroup.com/advice-on-remittances/" class="ce-inline">استعلام حواله یوان ←</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۵. داده‌های کلیدی علی‌بابا، نشان‌ها و مقایسه فروشندگان ===================== -->
+    <section class="ce-sec" id="ce-alibaba-data">
+      <div class="ce-wrap">
+        <div class="ce-head">
+          <div class="ce-eyebrow"><span class="ce-eyebrow-dot"></span>راهنمای داده‌محور و به‌روز</div>
+          <h2 class="ce-h2">سایت <span>علی‌بابا (Alibaba.com)</span> در یک نگاه</h2>
+          <p class="ce-sub">بزرگ‌ترین بازار B2B جهان برای خرید عمده، نمونه (Sample) و تولید سفارشی با برند اختصاصی (OEM/ODM).</p>
+        </div>
+
+        <div class="ce-data-grid">
+          <div class="ce-data-pill"><strong>+۲۵ سال</strong><span>سابقه تجارت B2B جهانی</span></div>
+          <div class="ce-data-pill"><strong>+۶۰۰۰</strong><span>دسته‌بندی تخصصی محصول</span></div>
+          <div class="ce-data-pill"><strong>+۱۹۰</strong><span>کشور و منطقه فعال</span></div>
+          <div class="ce-data-pill"><strong>۱۰ تا ۳۰٪</strong><span>صرفه‌جویی با حذف واسطه‌ها</span></div>
+        </div>
+
+        <!-- تفاوت نشان‌های علی‌بابا -->
+        <div class="ce-grid-3" style="margin-bottom:24px;">
+          <a href="https://chinaexpressgroup.com/%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%DA%86%DB%8C%D9%86%DB%8C/" class="ce-card ce-card-link">
+            <span class="ce-badge-chip ce-badge-ver">✓ Verified Supplier</span>
+            <h3>تأمین‌کننده بازرسی‌شده</h3>
+            <p>نشان می‌دهد شرکت ثالث (مانند SGS یا TÜV) مشخصات کارخانه را بررسی کرده است؛ فیلتر اولیه مناسب، اما نیازمند بررسی حقوقی تکمیلی.</p>
+            <span class="ce-more">راهنمای اعتبارسنجی فروشنده ←</span>
+          </a>
+          <a href="https://chinaexpressgroup.com/inspection/" class="ce-card ce-card-link">
+            <span class="ce-badge-chip ce-badge-trd">♛ Trade Assurance</span>
+            <h3>تضمین سفارش پلتفرم</h3>
+            <p>ابزار حفاظتی علی‌بابا برای زمان تحویل است؛ اما برای خریدار ایرانی، بازرسی فیزیکی بار در انبار چین پیش از ارسال، امنیت واقعی را تضمین می‌کند.</p>
+            <span class="ce-more">بازرسی کالا در چین ←</span>
+          </a>
+          <a href="https://chinaexpressgroup.com/%d8%a7%d8%b1%d8%b2%db%8c%d8%a7%d8%a8%db%8c-%da%a9%db%8c%d9%81%db%8c-%d9%88-%d8%ad%d9%82%d9%88%d9%82%db%8c/" class="ce-card ce-card-link">
+            <span class="ce-badge-chip ce-badge-gld">★ Gold Supplier</span>
+            <h3>عضویت پولی فروشنده</h3>
+            <p>صرفاً یک عضویت پولی در علی‌باباست و به‌تنهایی سند اعتبار یا کارخانه بودن نیست؛ حتماً پیش از واریز استعلام ثبتی و تطابق حساب بانکی بگیرید.</p>
+            <span class="ce-more">ارزیابی حقوقی در چین ←</span>
+          </a>
+        </div>
+
+        <!-- مقایسه تولیدکننده vs شرکت بازرگانی -->
+        <div class="ce-grid-2">
+          <article class="ce-card">
+            <h3>۱. تولیدکنندگان (Manufacturers) · بهترین برای عمده و برند اختصاصی</h3>
+            <ul class="ce-list" style="margin-top:12px;">
+              <li>کف قیمت واقعی کارخانه به دلیل حذف واسطه‌ها</li>
+              <li>امکان تولید سفارشی با لوگو و بسته‌بندی شما (OEM / ODM)</li>
+              <li>قابلیت بازرسی حضوری خط تولید و کنترل مواد اولیه</li>
+            </ul>
+            <a href="https://chinaexpressgroup.com/purchase-contract/" class="ce-inline">عقد قرارداد مستقیم با کارخانه ←</a>
+          </article>
+          <article class="ce-card">
+            <h3>۲. شرکت‌های تجاری – بازرگانی (Trading) · مناسب سبد متنوع و خرد</h3>
+            <ul class="ce-list" style="margin-top:12px;">
+              <li>تأمین هم‌زمان چند مدل کالای مختلف از کارخانه‌های متعدد</li>
+              <li>انعطاف بیشتر در حداقل سفارش (MOQ) و تست اولیه بازار</li>
+              <li>قیمت معمولاً بالاتر از کارخانه و نیازمند مقایسه با <a href="https://chinaexpressgroup.com/buy-from-1688/" class="ce-inline">سایت ۱۶۸۸</a></li>
+            </ul>
+            <a href="https://chinaexpressgroup.com/sourcing/" class="ce-inline">تشخیص کارخانه از واسطه با سورسینگ ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۶. فرم استعلام مستقیم واتساپ ===================== -->
+    <section class="ce-sec ce-sec-alt" id="ce-whatsapp-inquiry">
+      <div class="ce-wrap">
+        <div class="ce-wa-card">
+          <div>
+            <div class="ce-eyebrow"><span class="ce-eyebrow-dot"></span>ثبت سریع درخواست · واتساپ</div>
+            <h2 class="ce-h2">لینک علی‌بابا را بفرستید؛ <span>استعلام دقیق</span> بگیرید</h2>
+            <p class="ce-sub" style="margin-bottom:18px;">مشخصات زیر را پر کنید تا پیام شما منظم و آماده مستقیماً به واتساپ کارشناسان بازرگانی چاینا اکسپرس ارسال شود.</p>
+            <ul class="ce-list">
+              <li>بررسی رایگان اولیه لینک محصول و اعلام مسیر پیشنهادی</li>
+              <li>مقایسه نرخ فروشنده علی‌بابا با کارخانه مرجع در ۱۶۸۸</li>
+              <li>شفافیت کامل قیمت کالا، تعرفه خدمات و هزینه حمل تا ایران</li>
+            </ul>
+            <div class="ce-actions">
+              <a href="tel:02182801721" class="ce-btn ce-btn-light" style="padding:10px 18px; font-size:13.5px;">تماس: ۰۲۱۸۲۸۰۱۷۲۱</a>
+              <a href="https://chinaexpressgroup.com/consultation-request/" class="ce-btn ce-btn-light" style="padding:10px 18px; font-size:13.5px;">فرم مشاوره سایت ←</a>
+            </div>
+          </div>
+
+          <form id="ceAliWaForm" class="ce-form-grid" novalidate>
+            <div class="ce-f"><label for="ceName">نام و نام خانوادگی *</label><input id="ceName" type="text" class="ce-inp" placeholder="مثلاً: علی رضایی" required></div>
+            <div class="ce-f"><label for="cePhone">شماره تماس / واتساپ *</label><input id="cePhone" type="tel" class="ce-inp" placeholder="09120000000" dir="ltr" required></div>
+            <div class="ce-f is-full"><label for="ceLink">لینک محصول در علی‌بابا (یا نام محصول) *</label><input id="ceLink" type="text" class="ce-inp" placeholder="https://www.alibaba.com/product-detail/..." dir="ltr" required></div>
+            <div class="ce-f">
+              <label for="ceType">نوع سفارش</label>
+              <select id="ceType" class="ce-sel">
+                <option value="خرید نمونه (Sample)">خرید نمونه (Sample)</option>
+                <option value="خرید خرد (Ready to Ship)">خرید خرد (Ready to Ship)</option>
+                <option value="خرید عمده و تجاری" selected>خرید عمده و تجاری</option>
+                <option value="تولید سفارشی با برند (OEM/ODM)">تولید سفارشی با برند (OEM/ODM)</option>
+              </select>
+            </div>
+            <div class="ce-f"><label for="ceQty">تعداد تقریبی یا بودجه</label><input id="ceQty" type="text" class="ce-inp" placeholder="مثلاً: ۲۰۰ عدد یا ۵۰۰۰ دلار"></div>
+            <div class="ce-f is-full">
+              <label>خدمات موردنیاز</label>
+              <fieldset class="ce-chks">
+                <label class="ce-chk"><input type="checkbox" name="srv" value="سورسینگ و اعتبارسنجی" checked> سورسینگ و اعتبارسنجی</label>
+                <label class="ce-chk"><input type="checkbox" name="srv" value="حواله یوان" checked> حواله یوان</label>
+                <label class="ce-chk"><input type="checkbox" name="srv" value="بازرسی کالا در چین"> بازرسی کالا در چین</label>
+                <label class="ce-chk"><input type="checkbox" name="srv" value="حمل تا ایران" checked> حمل تا ایران</label>
+              </fieldset>
+            </div>
+            <div class="ce-f is-full"><label for="ceNote">توضیحات تکمیلی (اختیاری)</label><textarea id="ceNote" rows="2" class="ce-txt" placeholder="شهر مقصد، روش حمل (هوایی/دریایی) یا جزئیات فنی..."></textarea></div>
+            <div class="ce-f is-full">
+              <button type="submit" class="ce-btn ce-btn-wa" style="width:100%; padding:13px 20px;">ارسال فوری درخواست به واتساپ چاینا اکسپرس ←</button>
+              <div id="ceWaStatus" class="ce-status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۷. سوالات متداول FAQ ===================== -->
+    <section class="ce-sec" id="ce-faq">
+      <div class="ce-wrap">
+        <div class="ce-head is-center">
+          <div class="ce-eyebrow"><span class="ce-eyebrow-dot"></span>پاسخ‌های شفاف</div>
+          <h2 class="ce-h2">سوالات متداول <span>خرید از علی‌بابا</span></h2>
+        </div>
+        <div class="ce-faq-list">
+          <details class="ce-faq" open>
+            <summary>آیا خرید تکی یا خرید نمونه (Sample) از علی‌بابا ممکن است؟<span class="ce-faq-plus">+</span></summary>
+            <div class="ce-faq-body">بله؛ بسیاری از فروشندگان بخش Ready to Ship یا ارسال نمونه دارند. برای سفارش‌های تکی شخصی، <a href="https://chinaexpressgroup.com/%d8%ae%d8%b1%db%8c%d8%af-%d8%a7%d8%b2-%d8%b9%d9%84%db%8c-%d8%a7%da%a9%d8%b3%d9%be%d8%b1%d8%b3-%d8%a8%d8%a7-%da%a9%d9%85%d8%aa%d8%b1%db%8c%d9%86-%da%a9%d8%a7%d8%b1%d9%85%d8%b2%d8%af/" class="ce-inline">خرید از علی‌اکسپرس</a> نیز گزینه اقتصادی‌تری است.</div>
+          </details>
+          <details class="ce-faq">
+            <summary>پرداخت هزینه خرید در علی‌بابا از داخل ایران چطور انجام می‌شود؟<span class="ce-faq-plus">+</span></summary>
+            <div class="ce-faq-body">به دلیل محدودیت کارت‌های شتاب، لینک محصول را برای چاینا اکسپرس ارسال کنید تا پس از تأیید فروشنده، پرداخت به‌صورت یوانی یا دلاری از طریق <a href="https://chinaexpressgroup.com/advice-on-remittances/" class="ce-inline">خدمات حواله یوان</a> انجام شود.</div>
+          </details>
+          <details class="ce-faq">
+            <summary>آیا نشان Verified یا Trade Assurance برای اعتماد کامل کافی است؟<span class="ce-faq-plus">+</span></summary>
+            <div class="ce-faq-body">خیر؛ این نشان‌ها فیلتر اولیه خوبی هستند اما جای <a href="https://chinaexpressgroup.com/%d8%a7%d8%b1%d8%b2%db%8c%d8%a7%d8%a8%db%8c-%da%a9%db%8c%d9%81%db%8c-%d9%88-%d8%ad%d9%82%d9%88%d9%82%db%8c/" class="ce-inline">ارزیابی حقوقی فروشنده</a> و <a href="https://chinaexpressgroup.com/inspection/" class="ce-inline">بازرسی کالا در چین</a> پیش از حمل را نمی‌گیرند.</div>
+          </details>
+          <details class="ce-faq">
+            <summary>بار خریداری‌شده از علی‌بابا چطور به ایران ارسال می‌شود؟<span class="ce-faq-plus">+</span></summary>
+            <div class="ce-faq-body">بسته به وزن و حجم بار، سفارش شما پس از تحویل در انبار چین به روش <a href="https://chinaexpressgroup.com/air-cargo-china-iran/" class="ce-inline">حمل هوایی اکسپرس</a> یا <a href="https://chinaexpressgroup.com/shipping-china-iran/" class="ce-inline">حمل دریایی (LCL/FCL)</a> به ایران ارسال و تحویل داده می‌شود.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ۸. CTA پایانی ===================== -->
+    <section class="ce-sec" style="padding-top:0;">
+      <div class="ce-wrap">
+        <div class="ce-final">
+          <div>
+            <h2>آماده شروع خرید مستقیم از علی‌بابا هستید؟</h2>
+            <p>لینک محصول را بفرستید تا تیم شانگهای و تهران، مسیر امن خرید، حواله یوان، بازرسی و حمل تا ایران را برایتان برآورد کنند.</p>
+          </div>
+          <div class="ce-actions">
+            <a href="#ce-whatsapp-inquiry" class="ce-btn" style="background:#ffffff; color:var(--ink) !important;">ثبت درخواست استعلام ←</a>
+            <a href="https://wa.me/989354288299" class="ce-btn ce-btn-wa" target="_blank" rel="noopener">چت مستقیم واتساپ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    var CE_WA_CFG={phoneNumber:'989354288299',mode:'wa_link',apiEndpoint:'',apiToken:''};
+    function ceInit(){
+      var root=document.querySelector('.ce-al-editorial');
+      if(!root||root.getAttribute('data-ce-ready')==='1')return;
+      root.setAttribute('data-ce-ready','1');
+      var fa=['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'];
+      function toFa(n){return String(n).padStart(2,'0').replace(/\d/g,function(d){return fa[d];});}
+      var decks=Array.prototype.slice.call(root.querySelectorAll('[data-scroll-deck]'));
+      decks.forEach(function(deck){
+        var p=deck.parentElement;
+        while(p&&p!==document.documentElement){
+          var cs=window.getComputedStyle(p);
+          if(cs.overflow==='hidden'||cs.overflowX==='hidden'||cs.overflowY==='hidden'){
+            p.style.setProperty('overflow','visible','important');
+            p.style.setProperty('overflow-x','clip','important');
+          }
+          p=p.parentElement;
+        }
+        var slides=Array.prototype.slice.call(deck.querySelectorAll('.ce-slide'));
+        var counter=deck.querySelector('[data-deck-counter]');
+        var bar=deck.querySelector('[data-deck-progress]');
+        var dots=Array.prototype.slice.call(deck.querySelectorAll('[data-go]'));
+        var prevBtn=deck.querySelector('[data-deck-prev]');
+        var nextBtn=deck.querySelector('[data-deck-next]');
+        var count=slides.length;
+        var activeIdx=0;
+        var lockUntil=0;
+        function showSlide(idx){
+          var safe=Math.max(0,Math.min(count-1,idx));
+          activeIdx=safe;
+          slides.forEach(function(s,i){
+            s.classList.toggle('is-active',i===safe);
+            s.classList.toggle('is-prev',i<safe);
+          });
+          if(counter)counter.textContent=toFa(safe+1)+' / '+toFa(count);
+          if(bar)bar.style.width=((safe+1)/count)*100+'%';
+          dots.forEach(function(d,i){d.classList.toggle('is-active',i===safe);});
+        }
+        function goToSlide(targetIdx){
+          var safe=Math.max(0,Math.min(count-1,targetIdx));
+          lockUntil=Date.now()+650;
+          showSlide(safe);
+          var rect=deck.getBoundingClientRect();
+          var deckTop=(window.pageYOffset||document.documentElement.scrollTop)+rect.top;
+          var scrollable=deck.offsetHeight-window.innerHeight;
+          if(scrollable>20){
+            var ratio=count>1?safe/(count-1):0;
+            window.scrollTo({top:deckTop+ratio*scrollable,behavior:'smooth'});
+          }
+        }
+        dots.forEach(function(d){d.addEventListener('click',function(){goToSlide(parseInt(d.getAttribute('data-go'),10));});});
+        if(prevBtn)prevBtn.addEventListener('click',function(){goToSlide(activeIdx-1);});
+        if(nextBtn)nextBtn.addEventListener('click',function(){goToSlide(activeIdx+1);});
+        var startX=0;
+        deck.addEventListener('touchstart',function(e){if(e.touches&&e.touches[0])startX=e.touches[0].clientX;},{passive:true});
+        deck.addEventListener('touchend',function(e){
+          if(!e.changedTouches||!e.changedTouches[0])return;
+          var dx=e.changedTouches[0].clientX-startX;
+          if(Math.abs(dx)>45){goToSlide(dx>0?activeIdx+1:activeIdx-1);}
+        },{passive:true});
+        deck._sync=function(){
+          if(Date.now()<lockUntil)return;
+          var rect=deck.getBoundingClientRect();
+          var vh=window.innerHeight||document.documentElement.clientHeight;
+          var scrollable=deck.offsetHeight-vh;
+          if(scrollable<=10)return;
+          var progress=Math.max(0,Math.min(1,-rect.top/scrollable));
+          if(bar)bar.style.width=((1/count)+progress*(1-1/count))*100+'%';
+          var idx=Math.min(count-1,Math.floor(progress*count*0.999));
+          if(idx!==activeIdx)showSlide(idx);
+        };
+        showSlide(0);
+      });
+      var raf=false;
+      function syncAll(){
+        if(!raf){
+          raf=true;
+          window.requestAnimationFrame(function(){
+            decks.forEach(function(d){if(d._sync)d._sync();});
+            raf=false;
+          });
+        }
+      }
+      window.addEventListener('scroll',syncAll,{passive:true});
+      document.addEventListener('scroll',syncAll,{passive:true,capture:true});
+      window.addEventListener('resize',syncAll,{passive:true});
+      syncAll();
+      root.querySelectorAll('a[href^="#"]').forEach(function(a){
+        a.addEventListener('click',function(e){
+          var href=a.getAttribute('href');
+          if(!href||href.length<2)return;
+          var el=document.querySelector(href);
+          if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});}
+        });
+      });
+      var form=root.querySelector('#ceAliWaForm');
+      var statusEl=root.querySelector('#ceWaStatus');
+      if(form){
+        form.addEventListener('submit',function(e){
+          e.preventDefault();
+          var name=(form.querySelector('#ceName').value||'').trim();
+          var phone=(form.querySelector('#cePhone').value||'').trim();
+          var link=(form.querySelector('#ceLink').value||'').trim();
+          var type=form.querySelector('#ceType').value;
+          var qty=(form.querySelector('#ceQty').value||'مشخص نشده').trim();
+          var note=(form.querySelector('#ceNote').value||'ندارد').trim();
+          var srvs=Array.prototype.slice.call(form.querySelectorAll('input[name="srv"]:checked')).map(function(c){return c.value;});
+          if(!name||!phone||!link){statusEl.textContent='لطفاً نام، شماره تماس و لینک یا نام محصول علی‌بابا را وارد کنید.';statusEl.classList.add('is-show');return;}
+          var msg='سلام، درخواست استعلام خرید از علی‌بابا (چاینا اکسپرس):\n👤 نام: '+name+'\n📞 تماس: '+phone+'\n🔗 لینک/کالا: '+link+'\n📦 نوع سفارش: '+type+'\n🔢 تعداد/بودجه: '+qty+'\n✅ خدمات: '+(srvs.length?srvs.join('، '):'خرید از علی‌بابا')+'\n📝 توضیحات: '+note;
+          var waUrl='https://api.whatsapp.com/send?phone='+encodeURIComponent(CE_WA_CFG.phoneNumber)+'&text='+encodeURIComponent(msg);
+          statusEl.textContent='پنجره واتساپ با اطلاعات تکمیل‌شده باز شد؛ دکمه ارسال را بزنید.';
+          statusEl.classList.add('is-show');
+          window.open(waUrl,'_blank','noopener');
+        });
+      }
+    }
+    if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',ceInit);}else{ceInit();}
+  })();
+  </script>
+</div>
